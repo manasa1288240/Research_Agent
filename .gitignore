@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+venv_new/
+
+# Environment variables
+.env
+
+# ChromaDB
+vector_store/
+
+# Node
+node_modules/
+
+# Vite
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
