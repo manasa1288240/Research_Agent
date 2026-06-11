@@ -383,7 +383,7 @@ try {
                 M
               </div>
               <div className="p-4 border-l-2 border-blue-500/50 bg-blue-950/10 italic text-slate-400 text-[11px] tracking-wide uppercase">
-                Orchestrating agents... Synthesizer-01 is retrieving neural logs
+                Thinking......
               </div>
             </div>
           )}

@@ -46,9 +46,21 @@ Structure:
 Use markdown formatting.
 """
 
-    response = client.models.generate_content(
-        model="gemini-2.5-flash",
-        contents=prompt
-    )
+    import time
+    for attempt in range(3):
+        try:
+            response = client.models.generate_content(
+                model="gemini-2.5-flash",
+                contents=prompt
+            )
+            break
+
+        except Exception as e:
+            print(f"Attempt {attempt+1} failed:", e)
+
+            if attempt < 2:
+                    time.sleep(10)
+            else:
+                raise e
 
     return response.text
